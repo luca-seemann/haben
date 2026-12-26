@@ -1,5 +1,5 @@
 {
-  "id": "09ec7b8a-573e-48d1-a27e-0c783a6aaab7",
+  "id": "37458b72-0f5e-4569-8ccf-2ae669aa4b4b",
   "prevId": "156d243f-a176-4254-962b-1280d14ce90e",
   "version": "7",
   "dialect": "postgresql",
@@ -23353,6 +23353,12 @@
           "type": "date",
           "primaryKey": false,
           "notNull": true
+        },
+        "covered_from": {
+          "name": "covered_from",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
         },
         "covered_to": {
           "name": "covered_to",
