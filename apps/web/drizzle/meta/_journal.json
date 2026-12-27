@@ -4614,6 +4614,20 @@
       "when": 1798415395502,
       "tag": "0658_datev_exports_trigger",
       "breakpoints": true
+    },
+    {
+      "idx": 659,
+      "version": "7",
+      "when": 1798417436966,
+      "tag": "0659_anlage_nachtraeglich",
+      "breakpoints": true
+    },
+    {
+      "idx": 660,
+      "version": "7",
+      "when": 1798417443638,
+      "tag": "0660_anlage_nachtraeglich_trigger",
+      "breakpoints": true
     }
   ]
 }
