@@ -1,6 +1,6 @@
 {
-  "id": "b32b9844-bf6b-4322-b78b-6d6396191a5c",
-  "prevId": "af80457f-50ba-4231-9f03-d941d246920b",
+  "id": "395104d8-a952-4ec5-9edd-b1229e0d509f",
+  "prevId": "66fc3209-0201-48c9-982f-45bd2ae6f093",
   "version": "7",
   "dialect": "postgresql",
   "tables": {
@@ -25491,6 +25491,12 @@
         "size": {
           "name": "size",
           "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "file_at": {
+          "name": "file_at",
+          "type": "timestamp with time zone",
           "primaryKey": false,
           "notNull": false
         },
