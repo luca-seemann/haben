@@ -1,5 +1,5 @@
 {
-  "id": "66fc3209-0201-48c9-982f-45bd2ae6f093",
+  "id": "b6805f33-838e-48cb-ae05-f3f15ea454cb",
   "prevId": "da6a7d81-215f-4c93-8126-1c80856b9a51",
   "version": "7",
   "dialect": "postgresql",
@@ -25499,6 +25499,13 @@
           "type": "timestamp with time zone",
           "primaryKey": false,
           "notNull": false
+        },
+        "previous_files": {
+          "name": "previous_files",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
         },
         "sevdesk_id": {
           "name": "sevdesk_id",
