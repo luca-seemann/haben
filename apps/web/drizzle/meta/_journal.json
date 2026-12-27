@@ -4614,6 +4614,20 @@
       "when": 1798415395502,
       "tag": "0658_datev_exports_trigger",
       "breakpoints": true
+    },
+    {
+      "idx": 659,
+      "version": "7",
+      "when": 1798417344292,
+      "tag": "0659_ablage_eingang",
+      "breakpoints": true
+    },
+    {
+      "idx": 660,
+      "version": "7",
+      "when": 1798417350877,
+      "tag": "0660_ablage_eingang_trigger",
+      "breakpoints": true
     }
   ]
 }
