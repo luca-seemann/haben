@@ -4579,6 +4579,20 @@
       "when": 1798407229656,
       "tag": "0653_kontakt_kundenart",
       "breakpoints": true
+    },
+    {
+      "idx": 654,
+      "version": "7",
+      "when": 1798409929409,
+      "tag": "0654_wiederkehrend_zusammenfassen",
+      "breakpoints": true
+    },
+    {
+      "idx": 655,
+      "version": "7",
+      "when": 1798409947532,
+      "tag": "0655_wiederkehrend_zusammenfassen_trigger",
+      "breakpoints": true
     }
   ]
 }
